@@ -22,7 +22,7 @@ export default function Hero() {
           </h1>
           <p className="mb-2.5 mt-7 max-w-[640px] text-[clamp(19px,2.4vw,26px)] opacity-0 animate-fade" style={delay('1.2s')}>
             Frontend engineer in Kathmandu, building <em className="not-italic text-brand">{word}</em>
-            <span className="mx-[3px] ml-0.5 inline-block h-[1em] w-[3px] animate-caret bg-brand align-[-.12em]" /> for AI tools, hospitality and wellness teams.
+            <span className="mx-[3px] ml-0.5 inline-block h-[1em] w-[3px] animate-caret bg-brand align-[-.12em]" /> for web products of every kind.
           </p>
           <div className="mt-7 flex flex-wrap gap-3.5 opacity-0 animate-fade" style={delay('1.4s')}>
             <a href="#projects" className={`${btn} border-white bg-white text-black hover:text-white`}>See my work</a>

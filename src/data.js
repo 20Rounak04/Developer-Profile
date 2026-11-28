@@ -26,7 +26,7 @@ export const ticker = ['React', 'Redux Toolkit', 'JavaScript', 'Tailwind CSS', '
 
 export const answers = {
   'What’s your stack?': 'React, Redux Toolkit, Tailwind CSS and Vite on the frontend, with REST APIs and Node.js when a project needs more.',
-  'What do you build?': 'Booking flows, admin dashboards and image-analysis tools. At Beam Lab: guest management, therapy sessions and meal plans for an Ayurvedic hotel.',
+  'What do you build?': 'All kinds of frontend: responsive interfaces, dashboards, forms and booking flows, plus the screens that talk to APIs. At Beam Lab I built guest management, therapy sessions and meal plans for an Ayurvedic hotel.',
   'How can we work together?': 'Product teams, startups and freelance projects. Message me below and tell me what you’re building.',
   'Any fun detail?': 'The red scanner that reveals my name nods to Final Scan, which measures angles from camera images.',
 }
@@ -35,7 +35,7 @@ export const answers = {
 export const experience = [
   {
     role: 'Software Engineer, Beam Lab Pvt. Ltd.',
-    meta: 'Feb 2025 to present, Lalitpur',
+    meta: 'Feb 2025 to Oct 2026, Lalitpur',
     bullets: [
       { label: 'Final Scan', text: 'built frontend workflows for an AI-assisted image-analysis product that reads camera images to calculate angles and related measurements.' },
       { label: 'Ayurveda Healthcare Management System', text: 'delivered frontend workflows across 5 operational areas: guest management, bookings, consultations, therapy sessions and meal plans.' },

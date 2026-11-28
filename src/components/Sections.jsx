@@ -19,8 +19,8 @@ export function About() {
         <H2>I turn designs into working products.</H2>
         <div className="grid items-start gap-14 md:grid-cols-[1.2fr_1fr]">
           <div>
-            <p className="mb-4 max-w-[60ch] text-neutral-300">I’m a software engineer at Beam Lab, where I build frontend workflows for real businesses: an AI image-analysis tool, an Ayurvedic hotel management system and a restaurant and parking app.</p>
-            <p className="mb-4 max-w-[60ch] text-neutral-300">I’m comfortable across interfaces, application logic, APIs and data-driven features. I care about responsive, practical products and I like working closely with a team to ship them.</p>
+            <p className="mb-4 max-w-[60ch] text-neutral-300">I’m a frontend developer in Kathmandu, and I do all sorts of frontend work: responsive interfaces, dashboards, forms, booking flows and the screens that connect to APIs. Until October 2026 I was a software engineer at Beam Lab, where I built frontends for products across AI, hospitality and wellness.</p>
+            <p className="mb-4 max-w-[60ch] text-neutral-300">I’m comfortable across interfaces, application logic, APIs and data-driven features. I care about responsive, practical products, and at Beam Lab I worked closely with a team to ship them.</p>
             <div className="mt-7 flex flex-wrap gap-2.5">
               {questions.map((t) => (
                 <button key={t} onClick={() => setQ(t)} className={`cursor-pointer rounded-full border px-4 py-2 text-[15px] font-medium transition-colors hover:border-brand ${q === t ? 'border-brand bg-brand' : 'border-neutral-600'}`}>{t}</button>
@@ -31,7 +31,7 @@ export function About() {
             </div>
           </div>
           <div className="grid gap-5 border-l-[3px] border-brand pl-6">
-            {[['Kathmandu, Nepal', 'Based here, working with Beam Lab in Lalitpur'], ['BSc (Hons) Computing', 'Islington College, 2022 to 2025'], ['4 AWS Academy certificates', 'Cloud, data engineering and machine learning']].map(([b, s]) => (
+            {[['Kathmandu, Nepal', 'Based here, open to new roles and collaborations'], ['BSc (Hons) Computing', 'Islington College, 2022 to 2025'], ['4 AWS Academy certificates', 'Cloud, data engineering and machine learning']].map(([b, s]) => (
               <div key={b}><b className="block font-display text-[22px] font-semibold">{b}</b><span className="text-[15px] text-neutral-400">{s}</span></div>
             ))}
           </div>
