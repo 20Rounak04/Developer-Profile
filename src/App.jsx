@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
@@ -40,6 +41,7 @@ export default function App() {
           <span>Built with React, Vite and Tailwind CSS</span>
         </div>
       </footer>
+      <Analytics />
     </>
   )
 }
